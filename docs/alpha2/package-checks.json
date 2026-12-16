@@ -1,0 +1,32 @@
+{
+  "Build": "0.1.0-alpha.2",
+  "Utc": "2026-12-15T22:18:35.1651175Z",
+  "Portable": {
+    "DiscordDoh": false,
+    "WorkerStartupMs": 111.3255,
+    "IdleWindowMs": 6049.1201,
+    "IdleCpuPercent": 0.06457550743619721,
+    "WorkingSetMiB": 33.16796875,
+    "PrivateMiB": 8.6640625
+  },
+  "PortableDohIdle": {
+    "DiscordDoh": true,
+    "WorkerStartupMs": 115.0251,
+    "IdleWindowMs": 6027.3439,
+    "IdleCpuPercent": 0,
+    "WorkingSetMiB": 33.16015625,
+    "PrivateMiB": 8.81640625
+  },
+  "Installed": {
+    "DiscordDoh": false,
+    "WorkerStartupMs": 100.6388,
+    "IdleWindowMs": 6040.8439,
+    "IdleCpuPercent": 0,
+    "WorkingSetMiB": 33.3984375,
+    "PrivateMiB": 9.0859375
+  },
+  "DnsConfigIdenticalAfterPortableAndAfterUninstall": true,
+  "PortableAndInstallerHashMatch": true,
+  "UninstallCheckPassed": true,
+  "Signed": false
+}

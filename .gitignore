@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+artifacts/
+dist/
+.vs/
+*.user
+*.pfx
+*.key
+*.pem
+*.log
+*.etl
+*.pcap*
+*.dmp
+*.tmp

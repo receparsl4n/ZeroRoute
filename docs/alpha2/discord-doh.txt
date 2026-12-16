@@ -1,0 +1,2 @@
+Gateway endpoint HTTP 200 public_gateway_metadata=True, DNS failures 0, split records 1, errors 0
+CDN root HTTP 403, DNS failures 0, split records 1, errors 0

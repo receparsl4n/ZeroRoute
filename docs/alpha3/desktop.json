@@ -1,0 +1,21 @@
+{
+  "Build": "0.1.0-alpha.3",
+  "Run": "Development client test",
+  "Seconds": 300,
+  "Samples": 298,
+  "FirstManifestAtSeconds": 1,
+  "MaxDiscordConnections": 7,
+  "Final": {
+    "ElapsedSeconds": 300,
+    "Client": "Discord",
+    "EstablishedClientSockets": 7,
+    "Open": 7,
+    "Changed": 8,
+    "Errors": 0,
+    "DnsFailures": 0,
+    "Manifests": 3,
+    "Failures": 0,
+    "LastCode": 200,
+    "IsRestored": true
+  }
+}

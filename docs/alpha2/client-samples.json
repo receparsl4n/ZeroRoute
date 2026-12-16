@@ -1,0 +1,57 @@
+[
+  {
+    "case": "web",
+    "process": "msedge",
+    "samples": 51,
+    "lastSampleSeconds": 50,
+    "maxEstablishedToWorker": 2,
+    "samplesWithConnection": 36,
+    "splitRecords": 5,
+    "relayErrors": 1,
+    "relayDnsFailures": 0
+  },
+  {
+    "case": "desktop",
+    "process": "Discord",
+    "samples": 54,
+    "lastSampleSeconds": 53,
+    "maxEstablishedToWorker": 0,
+    "samplesWithConnection": 0,
+    "splitRecords": 0,
+    "relayErrors": 2,
+    "relayDnsFailures": 0
+  },
+  {
+    "case": "desktop-alone",
+    "process": "Discord",
+    "samples": 93,
+    "lastSampleSeconds": 92,
+    "maxEstablishedToWorker": 2,
+    "samplesWithConnection": 88,
+    "splitRecords": 2,
+    "relayErrors": 0,
+    "relayDnsFailures": 0
+  },
+  {
+    "case": "desktop-default-updater",
+    "process": "Discord",
+    "samples": 40,
+    "lastSampleSeconds": 39,
+    "maxEstablishedToWorker": 2,
+    "samplesWithConnection": 38,
+    "splitRecords": 2,
+    "relayErrors": 0,
+    "relayDnsFailures": 0
+  },
+  {
+    "case": "desktop-env",
+    "process": "Discord",
+    "samples": 28,
+    "lastSampleSeconds": 27,
+    "maxEstablishedToWorker": 2,
+    "samplesWithConnection": 24,
+    "splitRecords": 2,
+    "relayErrors": 0,
+    "relayDnsFailures": 0
+  }
+]

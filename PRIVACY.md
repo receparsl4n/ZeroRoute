@@ -8,6 +8,8 @@ System DNS is the default. With the optional Discord DNS switch on, only the eng
 
 The Home test requests public gateway discovery on demand and skips ICMP while the engine uses Cloudflare. The separate Internet ping comparison uses system DNS and sends up to twenty ICMP requests to discord.com. Test reports contain aggregate benchmark timings, resource use, sample counts and UTC time. Update checks are disabled by default and require a configured build. When enabled they contact GitHub, which receives ordinary request metadata including the public IP. No credentials are required.
 
+When the engine is off, **Open Discord** enables Cloudflare DNS for the engine’s Discord requests for that session. Cloudflare sees those names and your public IP. The launcher temporarily writes a local update address to Discord settings and records it for recovery. Discord receives manifest queries via HTTPS. The launcher removes the temporary setting after success or timeout.
+
 ## Türkçe
 
 Telemetri, reklam, zorunlu hesap veya otomatik ISS sorgusu yoktur. Paketler ve gezinme geçmişi günlüğe yazılmaz. Oturum sırasında geçici tamponlar ile sınırlı sayıda hedef için hata sayacı bellekte tutulur. İşlem istisnaları yalnızca eşleşen yerel TCP bağlantısının adını kullanır.
@@ -17,3 +19,5 @@ Ayarlar, seçilen alan adları ve istisnalar yukarıdaki kullanıcı dizinindedi
 Varsayılan olarak sistem DNS’i kullanılır. Bağlantı sayfasından açılan HTTPS üzerinden DNS seçeneği, motorun yerleşik Discord listesindeki alan adlarını ve alt alanlarını Cloudflare’a gönderir. Sağlayıcı bu adları ve genel IP adresinizi görür. Yanıtlar yalnızca motor belleğinde en çok 60 saniyelik kullanım için tutulur. Motor kapanınca önbellek silinir. Windows DNS ayarları değişmez. Sağlayıcı adı ve diğer alan adları sistem üzerinden çözülür. Tarayıcı ve PAC’nin doğrudan bağlantı seçeneği farklı DNS yolları kullanabilir.
 
 Ana ekrandaki Discord testi düğmeyle başlatılır. Motor Cloudflare kullanıyorsa bu test ICMP göndermez. Ayrı internet ping karşılaştırması sistem DNS’iyle discord.com adresine en çok 20 ICMP isteği gönderir. JSON raporunda tarih, süre, ölçüm sayısı ve kaynak tüketimi bulunur. Güncelleme denetimi varsayılan olarak kapalıdır. Yapılandırılıp açılırsa GitHub olağan bağlantı bilgilerini görür.
+
+Motor kapalıyken **Discord’u aç** seçeneği o oturumda motorun Discord sorguları için Cloudflare DNS kullanır. Cloudflare bu adları ve genel IP adresinizi görür. Başlatıcı, Discord ayarlarına geçici bir yerel güncelleme adresi ekler ve kurtarma amacıyla bu adresi kaydeder. Discord güncelleme bilgisi isteklerini HTTPS ile alır. Başlatıcı, yanıt geldiğinde veya süre dolduğunda geçici ayarı kaldırır.

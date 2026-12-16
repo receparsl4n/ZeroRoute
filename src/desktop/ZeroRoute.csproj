@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>../../assets/icons/ZeroRoute.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+    <Compile Include="../network/*.cs;../profiles/*.cs;../gaming/*.cs;../benchmark/*.cs;../updater/*.cs" />
+    <Content Include="../../configs/providers.json;../../artifacts/native/zr_core.dll" CopyToOutputDirectory="PreserveNewest" />
+    <Resource Include="../../assets/icons/ZeroRoute.ico" Link="ZeroRoute.ico" />
+  </ItemGroup>
+</Project>

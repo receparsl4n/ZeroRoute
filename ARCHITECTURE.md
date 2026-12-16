@@ -20,7 +20,7 @@ When enabled, the relay queries [Cloudflare’s HTTPS JSON endpoint](https://dev
 
 A pure Rust no_std function checks nested lengths and the server name in one complete TLS handshake record. It returns a split offset or zero. C# emits two consecutive records, preserving handshake bytes and record versions. No TLS termination or certificate substitution occurs. See [RFC 8446 section 5.1](https://www.rfc-editor.org/rfc/rfc8446#section-5.1). The separate test fixture is its own loopback TLS endpoint. No TLS client keys are read.
 
-Smart tries two variants on successive failed handshakes. Compatibility tries up to three. Gaming, Performance and Discord Only allow one. After these attempts the same host is forwarded unchanged for the session. Custom pins the chosen profile. A first response resembling ServerHello is a heuristic, not proof of application success. No request is replayed. Up to 256 failure entries are held in memory. The default concurrency limit is 128 tunnels with pooled 64 KiB copy buffers. Performance mode uses 64 tunnels with 8 KiB buffers. The first flight has a 12-second limit. The two directions close together on EOF.
+Smart tries two variants on successive failed handshakes. Compatibility and Discord Only try up to three. Gaming and Performance allow one. After these attempts the same host is forwarded unchanged for the session. Custom pins the chosen profile. A first response resembling ServerHello is a heuristic, not proof of application success. No request is replayed. Up to 256 failure entries are held in memory. The default concurrency limit is 128 tunnels with pooled 64 KiB copy buffers. Performance mode uses 64 tunnels with 8 KiB buffers. The first flight has a 12-second limit. The two directions close together on EOF.
 
 ## Decisions
 
@@ -32,3 +32,9 @@ Smart tries two variants on successive failed handshakes. Compatibility tries up
 ## Türkçe özet
 
 Arayüz aynı yürütülebilir dosyadan ayrı bir motor süreci başlatır. İki uç kullanıcıyı, işlem kimliğini ve beklenen programı denetler. Arayüz kaybolursa kanal kapanır. Kısıtlı yerel proxy yalnızca PAC ile seçilen HTTPS hedeflerine bağlanır. Rust ilk TLS kaydını doğrular, C# kayıtları aktarır. Başarısız denemede yalnızca yeni bağlantının profili değişir. Sürücü veya sistem genelinde ayar yoktur.
+
+## Discord Desktop startup
+
+With the worker stopped, Open Discord starts a session with Discord Only, Balanced and Cloudflare DNS for Discord. The saved profile stays intact. An active worker keeps its existing configuration.
+
+The worker temporarily sets NEW_UPDATE_ENDPOINT in Discord settings to a loopback address with a random path. Existing overrides take precedence. The local listener accepts only the app and phoenix manifest GET routes from a process named Discord. It fetches the JSON from updates.discord.com over HTTPS via the relay, without redirects or cookies. The worker removes its override after success, after a 60-second timeout or on shutdown. A local journal supports recovery after a crash. See [desktop test evidence](docs/alpha3/README.md).

@@ -1,0 +1,47 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.03
+Policy, IP filters, Rust boundary, regression & seeded fuzz: OK
+Real pipe, PAC, 32 concurrent denials: OK
+Forced parent shutdown: worker exited
+50 partial disconnects & restarts, handle delta 2
+{
+  "Utc": "2026-12-15T15:23:05.5740055+00:00",
+  "Direct": {
+    "Average": 0.08543700000000001,
+    "Minimum": 0.0391,
+    "Maximum": 0.3292,
+    "P95": 0.1832,
+    "P99": 0.3281,
+    "Jitter": 0.03507777777777778,
+    "DownloadMbps": 6654.984529948433,
+    "UploadMbps": 2151.766524089548,
+    "LocalDnsMs": 0.9071,
+    "CpuPercent": 7.037996623563348,
+    "WorkingSetMiB": 71.09375,
+    "FramingUs": null,
+    "Responses": 100
+  },
+  "Enabled": {
+    "Average": 0.15336300000000005,
+    "Minimum": 0.0715,
+    "Maximum": 0.9097,
+    "P95": 0.2819,
+    "P99": 0.5085,
+    "Jitter": 0.06345959595959592,
+    "DownloadMbps": 3422.1581735942195,
+    "UploadMbps": 6490.030656750771,
+    "LocalDnsMs": 1.467,
+    "CpuPercent": 14.642818318470288,
+    "WorkingSetMiB": 71.1171875,
+    "FramingUs": 9.5,
+    "Responses": 100
+  },
+  "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+}
+PASS: 50211 checks

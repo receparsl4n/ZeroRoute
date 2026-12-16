@@ -1,0 +1,42 @@
+Discord startup: fixed HTTPS destinations, ownership and settings recovery OK
+Control frames, opt-in DNS scope, cache, malformed and private answers: OK
+Policy, IP filters, Rust boundary, regression & seeded fuzz: OK
+Real pipe, PAC, 32 concurrent denials: OK
+Forced parent shutdown: worker exited
+50 partial disconnects & restarts, handle delta 2
+Gaming mode: real process exception, fragmented header and byte forwarding OK
+{
+  "Utc": "2026-12-16T20:35:45.7967911+00:00",
+  "Direct": {
+    "Average": 0.04157900000000001,
+    "Minimum": 0.0237,
+    "Maximum": 0.241,
+    "P95": 0.0745,
+    "P99": 0.0968,
+    "Jitter": 0.01134646464646464,
+    "DownloadMbps": 3871.025022784693,
+    "UploadMbps": 7807.895753344968,
+    "LocalDnsMs": 0.6676,
+    "CpuPercent": 7.416256814650062,
+    "WorkingSetMiB": 71.27734375,
+    "FramingUs": null,
+    "Responses": 100
+  },
+  "Enabled": {
+    "Average": 0.09115100000000004,
+    "Minimum": 0.0438,
+    "Maximum": 0.2447,
+    "P95": 0.1431,
+    "P99": 0.1654,
+    "Jitter": 0.01943333333333333,
+    "DownloadMbps": 8327.50493255736,
+    "UploadMbps": 6724.7393630879615,
+    "LocalDnsMs": 0.6869,
+    "CpuPercent": 23.557099393621417,
+    "WorkingSetMiB": 71.4375,
+    "FramingUs": 5.5,
+    "Responses": 100
+  },
+  "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+}
+PASS: 50282 checks

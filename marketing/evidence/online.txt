@@ -1,0 +1,10 @@
+Direct
+HostNotFound
+Changed records 0, errors 0
+Relay
+HttpRequestException
+Changed records 0, errors 1
+CDN root, relay=False, HostNotFound
+Changed records 0, errors 1
+CDN root, relay=True, HttpRequestException
+Changed records 0, errors 2

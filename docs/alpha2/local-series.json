@@ -1,0 +1,742 @@
+[
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.1799002+00:00",
+      "Direct": {
+        "Average": 0.03688800000000001,
+        "Minimum": 0.0236,
+        "Maximum": 0.2248,
+        "P95": 0.0593,
+        "P99": 0.0873,
+        "Jitter": 0.009082828282828284,
+        "DownloadMbps": 11875.783326549754,
+        "UploadMbps": 11293.605735249572,
+        "LocalDnsMs": 0.4751,
+        "CpuPercent": 20.822561128376254,
+        "WorkingSetMiB": 49.82421875,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.06277499999999996,
+        "Minimum": 0.0433,
+        "Maximum": 0.1839,
+        "P95": 0.0973,
+        "P99": 0.1297,
+        "Jitter": 0.01134545454545455,
+        "DownloadMbps": 10262.549547345241,
+        "UploadMbps": 9818.270983599361,
+        "LocalDnsMs": 0.4815,
+        "CpuPercent": 26.60570766925487,
+        "WorkingSetMiB": 50.1875,
+        "FramingUs": 2,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.3129324+00:00",
+      "Direct": {
+        "Average": 0.03819899999999999,
+        "Minimum": 0.0234,
+        "Maximum": 0.2051,
+        "P95": 0.0661,
+        "P99": 0.0787,
+        "Jitter": 0.009641414141414142,
+        "DownloadMbps": 11174.939470134714,
+        "UploadMbps": 10432.456666718486,
+        "LocalDnsMs": 0.4953,
+        "CpuPercent": 6.366439634336154,
+        "WorkingSetMiB": 51.05078125,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.07873599999999999,
+        "Minimum": 0.0428,
+        "Maximum": 0.2893,
+        "P95": 0.1404,
+        "P99": 0.2116,
+        "Jitter": 0.025642424242424234,
+        "DownloadMbps": 11036.189975003288,
+        "UploadMbps": 11607.718545680978,
+        "LocalDnsMs": 0.6378,
+        "CpuPercent": 26.879334238887353,
+        "WorkingSetMiB": 50.8671875,
+        "FramingUs": 2.9,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.4613064+00:00",
+      "Direct": {
+        "Average": 0.03146399999999999,
+        "Minimum": 0.0232,
+        "Maximum": 0.1878,
+        "P95": 0.0504,
+        "P99": 0.0555,
+        "Jitter": 0.005729292929292932,
+        "DownloadMbps": 11712.04802876141,
+        "UploadMbps": 12107.17566616753,
+        "LocalDnsMs": 0.4248,
+        "CpuPercent": 21.94152670898163,
+        "WorkingSetMiB": 53.58203125,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.06653400000000001,
+        "Minimum": 0.0427,
+        "Maximum": 0.2144,
+        "P95": 0.1072,
+        "P99": 0.177,
+        "Jitter": 0.014864646464646462,
+        "DownloadMbps": 11715.932960893855,
+        "UploadMbps": 11222.968760452204,
+        "LocalDnsMs": 0.6569,
+        "CpuPercent": 22.916336671418602,
+        "WorkingSetMiB": 53.70703125,
+        "FramingUs": 2.6,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.5881698+00:00",
+      "Direct": {
+        "Average": 0.03516300000000001,
+        "Minimum": 0.0234,
+        "Maximum": 0.222,
+        "P95": 0.0638,
+        "P99": 0.0714,
+        "Jitter": 0.00874848484848485,
+        "DownloadMbps": 11955.331801257727,
+        "UploadMbps": 11689.403239853684,
+        "LocalDnsMs": 0.4102,
+        "CpuPercent": 21.171283474339727,
+        "WorkingSetMiB": 54.43359375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.06197800000000003,
+        "Minimum": 0.0425,
+        "Maximum": 0.2328,
+        "P95": 0.0912,
+        "P99": 0.1152,
+        "Jitter": 0.010824242424242425,
+        "DownloadMbps": 11709.59571460976,
+        "UploadMbps": 11593.88145051224,
+        "LocalDnsMs": 0.4062,
+        "CpuPercent": 11.805996312751232,
+        "WorkingSetMiB": 54.25,
+        "FramingUs": 3.2,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.7324359+00:00",
+      "Direct": {
+        "Average": 0.03431199999999999,
+        "Minimum": 0.0235,
+        "Maximum": 0.1957,
+        "P95": 0.0504,
+        "P99": 0.0664,
+        "Jitter": 0.006607070707070706,
+        "DownloadMbps": 11929.404319616035,
+        "UploadMbps": 11047.999604892744,
+        "LocalDnsMs": 0.4082,
+        "CpuPercent": 20.81812222536067,
+        "WorkingSetMiB": 54.875,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.06273500000000001,
+        "Minimum": 0.0422,
+        "Maximum": 0.2131,
+        "P95": 0.0892,
+        "P99": 0.1266,
+        "Jitter": 0.009498989898989894,
+        "DownloadMbps": 2795.8182416584386,
+        "UploadMbps": 11596.08515344208,
+        "LocalDnsMs": 0.5508,
+        "CpuPercent": 9.70253427090345,
+        "WorkingSetMiB": 55.11328125,
+        "FramingUs": 3.1,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:42.925676+00:00",
+      "Direct": {
+        "Average": 0.043551,
+        "Minimum": 0.0261,
+        "Maximum": 0.2389,
+        "P95": 0.0693,
+        "P99": 0.0896,
+        "Jitter": 0.01101717171717171,
+        "DownloadMbps": 3119.006883217684,
+        "UploadMbps": 10009.525542546051,
+        "LocalDnsMs": 0.5227,
+        "CpuPercent": 14.235280719735792,
+        "WorkingSetMiB": 56.1484375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.07376299999999998,
+        "Minimum": 0.0447,
+        "Maximum": 0.2248,
+        "P95": 0.1128,
+        "P99": 0.1847,
+        "Jitter": 0.019055555555555558,
+        "DownloadMbps": 9856.919348442341,
+        "UploadMbps": 11175.869970690113,
+        "LocalDnsMs": 0.4588,
+        "CpuPercent": 21.368135016526967,
+        "WorkingSetMiB": 56.0234375,
+        "FramingUs": 3.5,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.0824846+00:00",
+      "Direct": {
+        "Average": 0.030466999999999987,
+        "Minimum": 0.0223,
+        "Maximum": 0.2121,
+        "P95": 0.0433,
+        "P99": 0.0614,
+        "Jitter": 0.005694949494949496,
+        "DownloadMbps": 9717.47234289024,
+        "UploadMbps": 2878.355736650225,
+        "LocalDnsMs": 0.5075,
+        "CpuPercent": 3.5299630037285445,
+        "WorkingSetMiB": 57.85546875,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.058658,
+        "Minimum": 0.0408,
+        "Maximum": 0.2252,
+        "P95": 0.0878,
+        "P99": 0.1799,
+        "Jitter": 0.01298383838383839,
+        "DownloadMbps": 12455.476901946957,
+        "UploadMbps": 11525.38581757604,
+        "LocalDnsMs": 0.5208,
+        "CpuPercent": 54.92915164781596,
+        "WorkingSetMiB": 58.29296875,
+        "FramingUs": 3.2,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.2112663+00:00",
+      "Direct": {
+        "Average": 0.035032,
+        "Minimum": 0.0204,
+        "Maximum": 0.2841,
+        "P95": 0.0521,
+        "P99": 0.1834,
+        "Jitter": 0.01306262626262626,
+        "DownloadMbps": 9961.386394335674,
+        "UploadMbps": 9130.581912679085,
+        "LocalDnsMs": 0.5568,
+        "CpuPercent": 18.13015186395366,
+        "WorkingSetMiB": 64.55859375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.059400999999999995,
+        "Minimum": 0.0418,
+        "Maximum": 0.1933,
+        "P95": 0.0844,
+        "P99": 0.1285,
+        "Jitter": 0.010988888888888892,
+        "DownloadMbps": 11035.827002137807,
+        "UploadMbps": 11703.8776400007,
+        "LocalDnsMs": 0.5241,
+        "CpuPercent": 30.170988890124693,
+        "WorkingSetMiB": 64.41796875,
+        "FramingUs": 3.7,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.3349285+00:00",
+      "Direct": {
+        "Average": 0.033937999999999996,
+        "Minimum": 0.0218,
+        "Maximum": 0.1912,
+        "P95": 0.0618,
+        "P99": 0.1405,
+        "Jitter": 0.007854545454545453,
+        "DownloadMbps": 10977.8776725393,
+        "UploadMbps": 12178.583042973287,
+        "LocalDnsMs": 0.5549,
+        "CpuPercent": 20.85012463370501,
+        "WorkingSetMiB": 65.078125,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.05278300000000002,
+        "Minimum": 0.0411,
+        "Maximum": 0.1884,
+        "P95": 0.0831,
+        "P99": 0.0934,
+        "Jitter": 0.006308080808080806,
+        "DownloadMbps": 12328.482933460706,
+        "UploadMbps": 10171.091846013944,
+        "LocalDnsMs": 0.5007,
+        "CpuPercent": 24.406321120019744,
+        "WorkingSetMiB": 65.23046875,
+        "FramingUs": 3.6,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.4810908+00:00",
+      "Direct": {
+        "Average": 0.03424500000000001,
+        "Minimum": 0.022,
+        "Maximum": 0.1878,
+        "P95": 0.0561,
+        "P99": 0.075,
+        "Jitter": 0.00798080808080808,
+        "DownloadMbps": 10812.848672338232,
+        "UploadMbps": 10151.551878015944,
+        "LocalDnsMs": 0.4661,
+        "CpuPercent": 19.786495795765372,
+        "WorkingSetMiB": 65.91015625,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.056133999999999996,
+        "Minimum": 0.0424,
+        "Maximum": 0.1974,
+        "P95": 0.0805,
+        "P99": 0.0919,
+        "Jitter": 0.008313131313131312,
+        "DownloadMbps": 11453.588203167668,
+        "UploadMbps": 11103.385837193911,
+        "LocalDnsMs": 0.48,
+        "CpuPercent": 11.834754261268957,
+        "WorkingSetMiB": 65.7265625,
+        "FramingUs": 4.3,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.6101026+00:00",
+      "Direct": {
+        "Average": 0.03125799999999999,
+        "Minimum": 0.023,
+        "Maximum": 0.1784,
+        "P95": 0.0583,
+        "P99": 0.0671,
+        "Jitter": 0.006590909090909091,
+        "DownloadMbps": 10995.144425329729,
+        "UploadMbps": 10651.01718856635,
+        "LocalDnsMs": 0.6649,
+        "CpuPercent": 26.625565314002746,
+        "WorkingSetMiB": 66.578125,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.06303500000000004,
+        "Minimum": 0.041,
+        "Maximum": 0.2338,
+        "P95": 0.093,
+        "P99": 0.1798,
+        "Jitter": 0.01438282828282828,
+        "DownloadMbps": 11886.721575712489,
+        "UploadMbps": 10167.547535718073,
+        "LocalDnsMs": 0.5005,
+        "CpuPercent": 17.181053668663516,
+        "WorkingSetMiB": 66.76171875,
+        "FramingUs": 3.3,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.7387899+00:00",
+      "Direct": {
+        "Average": 0.02954400000000001,
+        "Minimum": 0.023,
+        "Maximum": 0.1785,
+        "P95": 0.0477,
+        "P99": 0.0679,
+        "Jitter": 0.004874747474747474,
+        "DownloadMbps": 11691.23604118395,
+        "UploadMbps": 10749.113275243466,
+        "LocalDnsMs": 0.4421,
+        "CpuPercent": 35.339293404115956,
+        "WorkingSetMiB": 68.7890625,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.064884,
+        "Minimum": 0.0412,
+        "Maximum": 0.2167,
+        "P95": 0.1064,
+        "P99": 0.1377,
+        "Jitter": 0.017701010101010092,
+        "DownloadMbps": 8182.511004084618,
+        "UploadMbps": 12346.401251034864,
+        "LocalDnsMs": 0.6185,
+        "CpuPercent": 36.468690441418694,
+        "WorkingSetMiB": 67.77734375,
+        "FramingUs": 2.1,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:43.8820574+00:00",
+      "Direct": {
+        "Average": 0.030786999999999995,
+        "Minimum": 0.024,
+        "Maximum": 0.1748,
+        "P95": 0.0535,
+        "P99": 0.0703,
+        "Jitter": 0.005215151515151515,
+        "DownloadMbps": 11936.194084271561,
+        "UploadMbps": 11938.105098374072,
+        "LocalDnsMs": 0.6765,
+        "CpuPercent": 28.337114637910616,
+        "WorkingSetMiB": 69.68359375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.057383000000000024,
+        "Minimum": 0.0392,
+        "Maximum": 0.2182,
+        "P95": 0.0839,
+        "P99": 0.1085,
+        "Jitter": 0.009941414141414143,
+        "DownloadMbps": 11306.163488105667,
+        "UploadMbps": 9892.22641509434,
+        "LocalDnsMs": 0.5412,
+        "CpuPercent": 33.92830000217141,
+        "WorkingSetMiB": 70,
+        "FramingUs": 4,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.0009295+00:00",
+      "Direct": {
+        "Average": 0.02870200000000001,
+        "Minimum": 0.0211,
+        "Maximum": 0.2157,
+        "P95": 0.0485,
+        "P99": 0.0675,
+        "Jitter": 0.0048151515151515145,
+        "DownloadMbps": 11792.104023897382,
+        "UploadMbps": 11718.387930432353,
+        "LocalDnsMs": 0.418,
+        "CpuPercent": 14.896444683423141,
+        "WorkingSetMiB": 70.6640625,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.05844100000000001,
+        "Minimum": 0.0406,
+        "Maximum": 0.4373,
+        "P95": 0.076,
+        "P99": 0.0954,
+        "Jitter": 0.010082828282828277,
+        "DownloadMbps": 11349.760519550804,
+        "UploadMbps": 10907.221870073301,
+        "LocalDnsMs": 0.4119,
+        "CpuPercent": 24.225707623229393,
+        "WorkingSetMiB": 70.5234375,
+        "FramingUs": 2.4,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.1228007+00:00",
+      "Direct": {
+        "Average": 0.03025100000000001,
+        "Minimum": 0.0219,
+        "Maximum": 0.2064,
+        "P95": 0.049,
+        "P99": 0.0824,
+        "Jitter": 0.006107070707070706,
+        "DownloadMbps": 9895.873184398732,
+        "UploadMbps": 12164.675258759766,
+        "LocalDnsMs": 0.4481,
+        "CpuPercent": 13.912633116073655,
+        "WorkingSetMiB": 71.1484375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.058453,
+        "Minimum": 0.0415,
+        "Maximum": 0.2195,
+        "P95": 0.0974,
+        "P99": 0.2048,
+        "Jitter": 0.011253535353535352,
+        "DownloadMbps": 12391.540151780933,
+        "UploadMbps": 11708.574220113056,
+        "LocalDnsMs": 0.5327,
+        "CpuPercent": 31.106264174502456,
+        "WorkingSetMiB": 71.3671875,
+        "FramingUs": 2.3,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.24267+00:00",
+      "Direct": {
+        "Average": 0.03409299999999998,
+        "Minimum": 0.0235,
+        "Maximum": 0.2739,
+        "P95": 0.0535,
+        "P99": 0.2036,
+        "Jitter": 0.011524242424242416,
+        "DownloadMbps": 11570.094824316404,
+        "UploadMbps": 10171.86267525578,
+        "LocalDnsMs": 0.406,
+        "CpuPercent": 20.671379961792677,
+        "WorkingSetMiB": 72.46875,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.053448999999999997,
+        "Minimum": 0.0404,
+        "Maximum": 0.2147,
+        "P95": 0.0803,
+        "P99": 0.0902,
+        "Jitter": 0.007468686868686867,
+        "DownloadMbps": 12667.068838596426,
+        "UploadMbps": 11822.225667224522,
+        "LocalDnsMs": 0.4378,
+        "CpuPercent": 12.588847046918332,
+        "WorkingSetMiB": 72.30078125,
+        "FramingUs": 3.6,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.3612539+00:00",
+      "Direct": {
+        "Average": 0.031087000000000004,
+        "Minimum": 0.023,
+        "Maximum": 0.2263,
+        "P95": 0.0522,
+        "P99": 0.0609,
+        "Jitter": 0.004921212121212122,
+        "DownloadMbps": 11515.299770067606,
+        "UploadMbps": 10291.823451829585,
+        "LocalDnsMs": 0.4471,
+        "CpuPercent": 34.11417123414483,
+        "WorkingSetMiB": 73.0546875,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.05309099999999999,
+        "Minimum": 0.0399,
+        "Maximum": 0.1876,
+        "P95": 0.0788,
+        "P99": 0.0839,
+        "Jitter": 0.007705050505050505,
+        "DownloadMbps": 9451.68643136813,
+        "UploadMbps": 11889.248649127469,
+        "LocalDnsMs": 0.4889,
+        "CpuPercent": 23.88617796693083,
+        "WorkingSetMiB": 73.28125,
+        "FramingUs": 2.6,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.4848371+00:00",
+      "Direct": {
+        "Average": 0.029219000000000005,
+        "Minimum": 0.0235,
+        "Maximum": 0.1659,
+        "P95": 0.0404,
+        "P99": 0.0629,
+        "Jitter": 0.004658585858585858,
+        "DownloadMbps": 10202.947061148783,
+        "UploadMbps": 10007.137382383204,
+        "LocalDnsMs": 0.4056,
+        "CpuPercent": 20.274829367036045,
+        "WorkingSetMiB": 73.9140625,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.057264000000000016,
+        "Minimum": 0.0413,
+        "Maximum": 0.2345,
+        "P95": 0.0801,
+        "P99": 0.0931,
+        "Jitter": 0.01030808080808081,
+        "DownloadMbps": 9004.154512887255,
+        "UploadMbps": 11916.05951915906,
+        "LocalDnsMs": 0.4171,
+        "CpuPercent": 17.420651025058977,
+        "WorkingSetMiB": 73.77734375,
+        "FramingUs": 2.2,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": false,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.6090596+00:00",
+      "Direct": {
+        "Average": 0.029797999999999988,
+        "Minimum": 0.0213,
+        "Maximum": 0.1598,
+        "P95": 0.0463,
+        "P99": 0.0583,
+        "Jitter": 0.004946464646464645,
+        "DownloadMbps": 11943.416682980655,
+        "UploadMbps": 11513.916788195933,
+        "LocalDnsMs": 0.3881,
+        "CpuPercent": 22.026773278598856,
+        "WorkingSetMiB": 75.08984375,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.055569999999999994,
+        "Minimum": 0.0397,
+        "Maximum": 0.2064,
+        "P95": 0.0814,
+        "P99": 0.1088,
+        "Jitter": 0.009507070707070709,
+        "DownloadMbps": 11308.830844932763,
+        "UploadMbps": 12554.507426946535,
+        "LocalDnsMs": 0.5732,
+        "CpuPercent": 18.65823135490404,
+        "WorkingSetMiB": 75.3828125,
+        "FramingUs": 3.2,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  },
+  {
+    "relayFirst": true,
+    "result": {
+      "Utc": "2026-12-15T22:14:44.7722835+00:00",
+      "Direct": {
+        "Average": 0.027947999999999987,
+        "Minimum": 0.0235,
+        "Maximum": 0.1613,
+        "P95": 0.0452,
+        "P99": 0.0604,
+        "Jitter": 0.0036030303030303032,
+        "DownloadMbps": 11138.955300678872,
+        "UploadMbps": 10234.690254689645,
+        "LocalDnsMs": 0.4207,
+        "CpuPercent": 20.98092716227757,
+        "WorkingSetMiB": 76.11328125,
+        "FramingUs": null,
+        "Responses": 100
+      },
+      "Enabled": {
+        "Average": 0.05676800000000003,
+        "Minimum": 0.0382,
+        "Maximum": 0.2176,
+        "P95": 0.075,
+        "P99": 0.114,
+        "Jitter": 0.009968686868686865,
+        "DownloadMbps": 10430.348772147963,
+        "UploadMbps": 10920.889178193653,
+        "LocalDnsMs": 0.4845,
+        "CpuPercent": 17.124638875615393,
+        "WorkingSetMiB": 75.9453125,
+        "FramingUs": 3.1,
+        "Responses": 100
+      },
+      "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+    }
+  }
+]

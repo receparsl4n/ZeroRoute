@@ -1,0 +1,28 @@
+name: Discord compatibility issue
+description: Discord compatibility issue for ZeroRoute
+title: "[DISCORD] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use SECURITY.md for vulnerabilities. Remove IPs, names, paths, private URLs, tokens and traffic captures."
+  - type: input
+    id: version
+    attributes:
+      label: ZeroRoute release and Windows build
+      placeholder: "0.1.0-alpha.1, Windows 11 x64"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Details
+      description: "Web or desktop, app version and specific feature. Report DNS, HTTP status, split count before/after and reproducibility separately. No usernames, private messages or tokens."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed private and identifying information.
+          required: true

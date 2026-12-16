@@ -1,0 +1,17 @@
+{
+  "VerifiedUtc": "2026-12-16T20:36:57.4925493Z",
+  "Build": "0.1.0-alpha.3",
+  "DesktopVersion": "1.0.9274",
+  "ShortcutTargetsRunningApp": true,
+  "LibraryMatchesBuild": true,
+  "ProjectFilesPresent": false,
+  "DiscordStartedByZeroRoute": true,
+  "DiscordConnectionsToEngine": 7,
+  "SessionPACOwnedByEngine": true,
+  "FixedProxy": false,
+  "OldHelperCount": 0,
+  "TestProcesses": 0,
+  "DiscordOverrideGone": true,
+  "StartupJournalGone": true,
+  "ExistingPreferencesPreserved": true
+}

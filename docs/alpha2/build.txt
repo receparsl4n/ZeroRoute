@@ -1,0 +1,53 @@
+  Determining projects to restore...
+  Restored <project>\tests\Tests.csproj (in 1,01 sec).
+  Restored <project>\src\desktop\ZeroRoute.csproj (in 1,01 sec).
+  ZeroRoute -> <project>\src\desktop\bin\Release\net10.0-windows\win-x64\ZeroRoute.dll
+  Tests -> <project>\tests\bin\Release\net10.0-windows\win-x64\Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.44
+Control frames, opt-in DNS scope, cache, malformed and private answers: OK
+Policy, IP filters, Rust boundary, regression & seeded fuzz: OK
+Real pipe, PAC, 32 concurrent denials: OK
+Forced parent shutdown: worker exited
+50 partial disconnects & restarts, handle delta 4
+Gaming mode: real process exception, fragmented header and byte forwarding OK
+{
+  "Utc": "2026-12-15T22:14:40.536575+00:00",
+  "Direct": {
+    "Average": 0.035378999999999994,
+    "Minimum": 0.0245,
+    "Maximum": 0.2248,
+    "P95": 0.0626,
+    "P99": 0.0686,
+    "Jitter": 0.009259595959595954,
+    "DownloadMbps": 9677.534645612517,
+    "UploadMbps": 6973.436275783239,
+    "LocalDnsMs": 0.6116,
+    "CpuPercent": 16.405301773557486,
+    "WorkingSetMiB": 70.44921875,
+    "FramingUs": null,
+    "Responses": 100
+  },
+  "Enabled": {
+    "Average": 0.08652000000000003,
+    "Minimum": 0.0459,
+    "Maximum": 0.2371,
+    "P95": 0.1407,
+    "P99": 0.234,
+    "Jitter": 0.026159595959595966,
+    "DownloadMbps": 10425.811583395476,
+    "UploadMbps": 10500.197771936413,
+    "LocalDnsMs": 0.5257,
+    "CpuPercent": 19.976118151227844,
+    "WorkingSetMiB": 70.44921875,
+    "FramingUs": 2.6,
+    "Responses": 100
+  },
+  "Scope": "Local TLS echo only. 100 round trips, 8 MiB each way. CPU and working set include fixture and client. No Internet, ICMP loss or FPS measurement."
+}
+PASS: 50250 checks
+

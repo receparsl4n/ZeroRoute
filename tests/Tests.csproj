@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../src/desktop/ZeroRoute.csproj" />
+    <Using Include="System.IO" />
+    <Compile Include="../marketing/Capture.cs" Link="Capture.cs" />
+  </ItemGroup>
+</Project>

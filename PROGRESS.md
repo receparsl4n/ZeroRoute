@@ -1,4 +1,14 @@
-# ZeroRoute · 0.1.0-alpha.2
+# ZeroRoute · 0.1.0-alpha.3
+
+## 16 Aralık 2026 · Dağıtım
+
+Yayın derlemesindeki hata ayıklama yolu kaldırıldı. Yeniden derlemede uyarı veya hata yok, 50.282 kontrol geçti. Paketleme betiği isteğe bağlı kaynak arşivi, sürüme özel notlar ve SHA-256 listesi üretiyor. Etiket iş akışına temiz Windows ortamı için kurulum ve kaldırma testi eklendi. [Yayın yönergesi](docs/RELEASE.md) imzasız alfa ile imzalı dağıtım arasındaki farkı açıklıyor. GitHub iş akışı henüz çalıştırılmadı.
+
+## 16 Aralık 2026 · Masaüstü Discord
+
+Yerel başlatıcı, Discord’un resmî güncelleme bilgisine erişebiliyor. Hızlı başlatma, motor kapalıyken o oturumda Discord Only, Dengeli ve Cloudflare DNS kullanıyor. 1.0.9273 ile geliştirme testi ve 1.0.9274 ile masaüstü düğmesinden başlatma geçti. Diğer yardımcı kapalıyken Arkadaşlar ekranı açıldı ve 7 istemci bağlantısı doğrulandı. Windows DNS ayarlarına dokunulmadı. 50.282 otomatik kontrol geçti. Kurulum konumunda kaynak proje dosyası bulunmuyor. [Ölçümler, önceki başarısız denemeler ve kalan sınırlar](docs/alpha3/README.md).
+
+## 0.1.0-alpha.2 · Önceki çalışmalar
 
 ## 16 Aralık 2026 · Discord istemci denemeleri
 
